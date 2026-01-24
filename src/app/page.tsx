@@ -94,7 +94,7 @@ import { Phone } from 'lucide-react';
   
   <div className="flex justify-center">
     <img
-      src="/hero2.png" 
+      src="/hero.PNG" 
       alt="Team working together"
       className="rounded-md w-full max-w-xl"
     />
